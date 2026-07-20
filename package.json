@@ -1,0 +1,1 @@
+﻿{"name":"nixity-bot","version":"1.0.0","private":true,"description":"Nixity Discord bot - revokes licenses on guildMemberRemove/guildBanAdd","main":"index.js","type":"module","scripts":{"start":"node index.js"},"dependencies":{"discord.js":"^14.16.3"},"engines":{"node":">=18"}}
