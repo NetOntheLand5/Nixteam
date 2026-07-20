@@ -1,4 +1,4 @@
-﻿// Nixity Discord bot.
+// Nixity Discord bot.
 // Watches the configured guild for member leaves and bans, and revokes the
 // corresponding Nixteam license(s) by calling the `discord-revoke` Edge
 // Function (which uses the ADMIN_API_TOKEN to authenticate and the

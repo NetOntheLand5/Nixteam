@@ -1,4 +1,4 @@
-﻿# Nixity Discord bot
+# Nixity Discord bot
 
 Revoke Nixteam licenses automatically when a member leaves (or is banned/kicked from) the Nixity Discord server.
 
